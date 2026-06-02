@@ -11,6 +11,10 @@ No backend. No routing library. Pure React 18 + Vite + Tailwind CSS 3.
 **Dev server:** `npm run dev` → `localhost:5173`
 **Build check:** `npm run build`
 
+**GitHub repo:** https://github.com/niravbhatt1317/workflow-design
+**Live site:** https://niravbhatt1317.github.io/workflow-design/
+**Deploy:** Automatic via GitHub Actions on every push to `main` (`.github/workflows/deploy.yml`). Vite `base` is set to `/workflow-design/`.
+
 ---
 
 ## Reference documents (`ref_files/`)
